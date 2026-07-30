@@ -1,0 +1,21 @@
+/* ১. আরবি ফন্ট সেটআপ */
+@font-face {
+  font-family: 'AmiriKalpurush';
+  src: url('https://cdn.jsdelivr.net/gh/infoaiqbal/AmiriKalpurush@latest/amiri.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+  /* আরবি অক্ষরের ইউনিকোড রেঞ্জ */
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF;
+}
+
+/* ২. বাংলা ফন্ট সেটআপ */
+@font-face {
+  font-family: 'AmiriKalpurush';
+  src: url('https://cdn.jsdelivr.net/gh/infoaiqbal/AmiriKalpurush@latest/kalpurush.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+  /* বাংলা অক্ষরের ইউনিকোড রেঞ্জ */
+  unicode-range: U+0980-09FF;
+}
